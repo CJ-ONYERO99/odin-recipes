@@ -15,7 +15,7 @@ Recipes Included
 Skills Demonstrated
 
 By building this project, I practiced and demonstrated the following core web development fundamentals:
-• Semantic HTML Structure: Creating valid HTML5 boilerplate documents using headings (<h1>-<h3>), paragraphs (<p>), unordered lists (<ul>), and ordered lists (<ol>).
+• Semantic HTML Structure: Creating valid HTML5 boilerplate documents using headings, paragraphs, unordered lists, and ordered lists.
 • Relative File Navigation: Linking between the root index.html file and nested pages inside the recipes/ directory using relative paths (href and ../index.html).
 • Media Integration: Embedding images with descriptive alt attributes and clickable image anchors.
 • Git & GitHub Workflow: Initializing a repository, organizing a clean directory structure (recipes/ and images/), writing clear atomic commit messages, and deploying a static site with GitHub Pages.
